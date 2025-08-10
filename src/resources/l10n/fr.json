@@ -545,7 +545,7 @@
     "notificatorMail": "Email",
     "notificatorSms": "SMS",
     "notificatorFirebase": "Notification push",
-    "notificatorTraccar": "Notification Push",
+    "notificatorACPEC Tracker": "Notification Push",
     "notificatorTelegram": "Telegram",
     "notificatorPushover": "Pushover",
     "reportReplay": "Replay",

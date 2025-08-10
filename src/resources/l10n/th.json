@@ -545,7 +545,7 @@
     "notificatorMail": "อีเมล",
     "notificatorSms": "ส่งข้อความ",
     "notificatorFirebase": "การแจ้งเตือนแบบพุช",
-    "notificatorTraccar": "การแจ้งเตือนแบบพุช",
+    "notificatorACPEC Tracker": "การแจ้งเตือนแบบพุช",
     "notificatorTelegram": "Telegram",
     "notificatorPushover": "Pushover",
     "reportReplay": "เล่นซ้ำ",

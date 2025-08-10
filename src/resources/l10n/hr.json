@@ -545,7 +545,7 @@
     "notificatorMail": "Email",
     "notificatorSms": "SMS",
     "notificatorFirebase": "Push obavijest",
-    "notificatorTraccar": "Push obavijest",
+    "notificatorACPEC Tracker": "Push obavijest",
     "notificatorTelegram": "Telegram",
     "notificatorPushover": "Pošalji",
     "reportReplay": "Ponovi",

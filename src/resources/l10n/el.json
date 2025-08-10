@@ -545,7 +545,7 @@
     "notificatorMail": "Ηλεκτρονικό ταχυδρομείο",
     "notificatorSms": "SMS",
     "notificatorFirebase": "Ειδοποίηση Push",
-    "notificatorTraccar": "Ειδοποίηση Push",
+    "notificatorACPEC Tracker": "Ειδοποίηση Push",
     "notificatorTelegram": "Telegram",
     "notificatorPushover": "Pushover",
     "reportReplay": "Επανάληψη",

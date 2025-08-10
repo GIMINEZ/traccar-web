@@ -545,7 +545,7 @@
     "notificatorMail": "Sähköposti",
     "notificatorSms": "Tekstiviesti",
     "notificatorFirebase": "Ponnahdusilmoitus",
-    "notificatorTraccar": "Ponnahdusilmoitus",
+    "notificatorACPEC Tracker": "Ponnahdusilmoitus",
     "notificatorTelegram": "Telegram",
     "notificatorPushover": "Pushover",
     "reportReplay": "Toista",
