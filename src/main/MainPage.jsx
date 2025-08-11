@@ -108,7 +108,7 @@ const MainPage = () => {
           onEventsClick={onEventsClick}
         />
       )}
-      <div className={classes.sidebar}>
+      <div>
         <Paper square elevation={3} className={classes.header}>
           <MainToolbar
             filteredDevices={filteredDevices}

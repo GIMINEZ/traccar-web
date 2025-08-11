@@ -10,11 +10,11 @@ const useStyles = makeStyles()((theme) => ({
     maxHeight: '120px',
     width: 'auto',
     height: 'auto',
-    margin: theme.spacing(2),
+  //   margin: theme.spacing(2),
   },
 }));
 
-const LogoImage = ({ color }) => {
+const LogoImage = ({ color, className }) => {
   const theme = useTheme();
   const { classes } = useStyles();
 
@@ -25,11 +25,12 @@ const LogoImage = ({ color }) => {
 
   if (logo) {
     if (expanded && logoInverted) {
-      return <img className={classes.image} src={logoInverted} alt="" />;
+      return <img className={`${classes.image} ${className || ''}`} src={logoInverted} alt="" />;
     }
-    return <img className={classes.image} src={logo} alt="" />;
+    return <img className={`${classes.image} ${className || ''}`} src={logo} alt="" />;
   }
-  return <Logo className={classes.image} style={{ color }} />;
+  return <Logo className={`${classes.image} ${className || ''}`} style={{ color }} />;
+  
 };
 
 export default LogoImage;
